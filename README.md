@@ -137,6 +137,8 @@ If you want the same kind of work in the cloud, pay per use:
 
 - Apify store: [https://apify.com/tidybytetools](https://apify.com/tidybytetools)
 - HTTPS API: [https://tidybytetools.tidybytetools.workers.dev](https://tidybytetools.tidybytetools.workers.dev)
+- Agent skills for Claude Code, Cursor and Codex: [Agent Data Skills Pack](https://tidybyte.gumroad.com/l/agent-data-skills) ($1+, suggested $7) and the free [json-repair-skill](https://github.com/tidybytetools/json-repair-skill)
+- Ready-to-import n8n workflows for messy data: [n8n Data Cleanup Pack](https://tidybyte.gumroad.com/l/n8n-data-cleanup-pack) ($1+, suggested $5)
 
 The site is [https://tidybytetools.github.io](https://tidybytetools.github.io).
 
