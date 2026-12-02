@@ -14,6 +14,9 @@
 [![MCP server](https://img.shields.io/badge/MCP-stdio-purple.svg)](#use-it-from-claude-desktop-cursor-or-vs-code)
 [![Tests](https://github.com/tidybytetools/tidy-byte-tools/actions/workflows/tests.yml/badge.svg)](https://github.com/tidybytetools/tidy-byte-tools/actions/workflows/tests.yml)
 [![Version](https://img.shields.io/badge/version-0.1.3-blue.svg)](https://github.com/tidybytetools/tidy-byte-tools/releases/tag/v0.1.3)
+[![PyPI](https://img.shields.io/pypi/v/tidy-byte-tools)](https://pypi.org/project/tidy-byte-tools/)
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/tidybytetools/tidy-byte-tools/badge)](https://scorecard.dev/viewer/?uri=github.com/tidybytetools/tidy-byte-tools)
+[![Glama](https://glama.ai/mcp/servers/tidybytetools/tidy-byte-tools/badges/score.svg)](https://glama.ai/mcp/servers/tidybytetools/tidy-byte-tools)
 
 One install for our free local tools: fix broken JSON, pull tables out of a PDF, turn documents into Markdown, and more. It also starts **one MCP server** with all of those tools, so an AI assistant can use them on your computer. No API key.
 
