@@ -145,7 +145,7 @@ If you want the same kind of work in the cloud, pay per use:
 - n8n prompts plus workflows for alerts, retries, and duplicate webhooks: [n8n Prompt + Reliability Pack](https://tidybyte.gumroad.com/l/n8n-prompt-reliability-pack) ($1+, suggested $5)
 - One-page command PDFs (git, jq, SQL, cron, Docker, and more): [Dev Cheat Sheets](https://tidybyte.gumroad.com/l/dev-cheat-sheets) ($3)
 
-The site is [https://tidybytetools.github.io](https://tidybytetools.github.io).
+The site is [https://tidybytetools.com](https://tidybytetools.com).
 
 ## Limits
 
