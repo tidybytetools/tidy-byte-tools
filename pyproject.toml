@@ -12,7 +12,7 @@ license-files = ["LICENSE"]
 authors = [{name = "Tidy Byte Tools"}]
 requires-python = ">=3.10"
 dependencies = [
-  "mcp>=1.10,<2",
+  "mcp>=1.10,<3",
   "json-shaper-lite>=1.1.2",
   "md-chunk-lite>=1.1.1",
   "doc2md-lite>=1.2.2",
