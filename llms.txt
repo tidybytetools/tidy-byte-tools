@@ -11,9 +11,9 @@
 - You want one install or one MCP server for several local Tidy Byte Tools, instead of adding each lite on its own.
 
 ## Don't use when
-- You need a hosted / pay-per-use run. Use the Apify store: https://apify.com/tidybytetools or the HTTPS API: https://tidybytetools.tidybytetools.workers.dev
+- You need a hosted / pay-per-use run. Use the Apify store: https://apify.com/tidybytetools or the HTTPS API: https://api.tidybytetools.com
 
 ## Links
 - [README](https://github.com/tidybytetools/tidy-byte-tools/blob/main/README.md)
 - [Apify store](https://apify.com/tidybytetools)
-- [HTTPS API](https://tidybytetools.tidybytetools.workers.dev)
+- [HTTPS API](https://api.tidybytetools.com)

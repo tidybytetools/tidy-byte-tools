@@ -48,7 +48,7 @@ Installing this package also gives you the original commands
 (json-repair-lite, doc2md-lite, and so on).
 
 Paid cloud tools:  https://apify.com/tidybytetools
-HTTPS API:         https://tidybytetools.tidybytetools.workers.dev
+HTTPS API:         https://api.tidybytetools.com
 Source:            https://github.com/tidybytetools/tidy-byte-tools
 """
 
