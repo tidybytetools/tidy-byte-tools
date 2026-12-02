@@ -2,7 +2,11 @@
 
 What changed in tidy-byte-tools, newest first.
 
-## 0.1.1 - unreleased
+## 0.1.2 - 2026-12-02
+
+- MCP Registry listing: plainer description, an icon, and links to the hosted paid version ([Apify](https://apify.com/tidybytetools?ref=mcp-registry), [API.market](https://api.market/store/tidy-byte-tools/tidy-byte-tools-api)). No code changes.
+
+## 0.1.1 - 2026-11-17
 
 - First PyPI release. Every dependency now comes from PyPI (no GitHub installs). hash-lite is installed as `tidy-hash-lite`, its PyPI name.
 - Shorter MCP Registry description.
