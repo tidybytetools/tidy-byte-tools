@@ -2,6 +2,10 @@
 
 What changed in tidy-byte-tools, newest first.
 
+## 0.1.3 - 2026-12-02
+
+- Links now point to tidybytetools.com. The package is also listed in the MCP Registry as `com.tidybytetools/tidy-byte-tools`, under our own domain. No code changes.
+
 ## 0.1.2 - 2026-12-02
 
 - MCP Registry listing: plainer description, an icon, and links to the hosted paid version ([Apify](https://apify.com/tidybytetools?ref=mcp-registry), [API.market](https://api.market/store/tidy-byte-tools/tidy-byte-tools-api)). No code changes.

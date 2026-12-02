@@ -13,7 +13,7 @@
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
 [![MCP server](https://img.shields.io/badge/MCP-stdio-purple.svg)](#use-it-from-claude-desktop-cursor-or-vs-code)
 [![Tests](https://github.com/tidybytetools/tidy-byte-tools/actions/workflows/tests.yml/badge.svg)](https://github.com/tidybytetools/tidy-byte-tools/actions/workflows/tests.yml)
-[![Version](https://img.shields.io/badge/version-0.1.2-blue.svg)](https://github.com/tidybytetools/tidy-byte-tools/releases/tag/v0.1.2)
+[![Version](https://img.shields.io/badge/version-0.1.3-blue.svg)](https://github.com/tidybytetools/tidy-byte-tools/releases/tag/v0.1.3)
 
 One install for our free local tools: fix broken JSON, pull tables out of a PDF, turn documents into Markdown, and more. It also starts **one MCP server** with all of those tools, so an AI assistant can use them on your computer. No API key.
 
@@ -22,6 +22,7 @@ This does not replace the individual lite repos. It is a doorway that installs t
 Need the same tools in the cloud with no install? They are on [Apify](https://apify.com/tidybytetools?ref=readme).
 
 <!-- mcp-name: io.github.tidybytetools/tidy-byte-tools -->
+<!-- mcp-name: com.tidybytetools/tidy-byte-tools -->
 
 ## Try it
 

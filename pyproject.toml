@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "tidy-byte-tools"
-version = "0.1.2"
+version = "0.1.3"
 description = "One install and one MCP server for the Tidy Byte Tools lite CLIs: repair JSON, extract PDF tables, convert documents to Markdown, and more. Runs locally. No API key."
 readme = "README.md"
 license = "MIT"
@@ -40,14 +40,14 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/tidybytetools/tidy-byte-tools"
-Documentation = "https://github.com/tidybytetools/tidy-byte-tools#readme"
+Homepage = "https://tidybytetools.com/"
+Documentation = "https://tidybytetools.com/connect/"
 Source = "https://github.com/tidybytetools/tidy-byte-tools"
 Issues = "https://github.com/tidybytetools/tidy-byte-tools/issues"
 Changelog = "https://github.com/tidybytetools/tidy-byte-tools/blob/main/CHANGELOG.md"
 Apify = "https://apify.com/tidybytetools"
-API = "https://tidybytetools.tidybytetools.workers.dev"
-Website = "https://tidybytetools.github.io"
+API = "https://api.tidybytetools.com"
+Website = "https://tidybytetools.com"
 
 [project.scripts]
 tidy-byte-tools = "tidy_byte_tools:main"
