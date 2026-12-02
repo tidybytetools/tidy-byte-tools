@@ -19,6 +19,8 @@ One install for our free local tools: fix broken JSON, pull tables out of a PDF,
 
 This does not replace the individual lite repos. It is a doorway that installs them together.
 
+Need the same tools in the cloud with no install? They are on [Apify](https://apify.com/tidybytetools?ref=readme).
+
 <!-- mcp-name: io.github.tidybytetools/tidy-byte-tools -->
 
 ## Try it
@@ -135,7 +137,7 @@ You can also start the server yourself with `tidy-byte-tools mcp`.
 
 If you want the same kind of work in the cloud, pay per use:
 
-- Apify store: [https://apify.com/tidybytetools](https://apify.com/tidybytetools)
+- Apify store: [https://apify.com/tidybytetools?ref=readme](https://apify.com/tidybytetools?ref=readme)
 - HTTPS API: [https://tidybytetools.tidybytetools.workers.dev](https://tidybytetools.tidybytetools.workers.dev)
 - Agent skills for Claude Code, Cursor and Codex: [Agent Data Skills Pack](https://tidybyte.gumroad.com/l/agent-data-skills) ($1+, suggested $7) and the free [json-repair-skill](https://github.com/tidybytetools/json-repair-skill)
 - Instruction files for those agents: [AGENTS.md Starter Pack](https://tidybyte.gumroad.com/l/agents-md-starter-pack) ($1+, suggested $5)
