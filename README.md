@@ -9,6 +9,9 @@
 
 # Tidy Byte Tools
 
+**Install in Claude Code:** `claude mcp add tidy-byte-tools -- uvx --from tidy-byte-tools tidy-byte-tools-mcp`  
+**Use it when you ask:** "Fix this JSON, or pull the tables out of this PDF."
+
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](https://github.com/tidybytetools/tidy-byte-tools/blob/main/LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
 [![MCP server](https://img.shields.io/badge/MCP-stdio-purple.svg)](#use-it-from-claude-desktop-cursor-or-vs-code)
