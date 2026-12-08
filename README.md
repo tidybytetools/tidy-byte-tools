@@ -146,13 +146,13 @@ If you want the same kind of work in the cloud, pay per use:
 
 - Apify store: [https://apify.com/tidybytetools?ref=readme](https://apify.com/tidybytetools?ref=readme)
 - HTTPS API: [https://api.tidybytetools.com](https://api.tidybytetools.com)
-- Agent skills for Claude Code, Cursor and Codex: [Agent Data Skills Pack](https://tidybyte.gumroad.com/l/agent-data-skills) ($1+, suggested $7) and the free [json-repair-skill](https://github.com/tidybytetools/json-repair-skill)
-- Instruction files for those agents: [AGENTS.md Starter Pack](https://tidybyte.gumroad.com/l/agents-md-starter-pack) ($1+, suggested $5)
-- Ready-to-import n8n workflows for messy data: [n8n Data Cleanup Pack](https://tidybyte.gumroad.com/l/n8n-data-cleanup-pack) ($1+, suggested $5)
-- n8n prompts plus workflows for alerts, retries, and duplicate webhooks: [n8n Prompt + Reliability Pack](https://tidybyte.gumroad.com/l/n8n-prompt-reliability-pack) ($1+, suggested $5)
-- One-page command PDFs (git, jq, SQL, cron, Docker, and more): [Dev Cheat Sheets](https://tidybyte.gumroad.com/l/dev-cheat-sheets) ($3)
+- Agent skills for Claude Code, Cursor and Codex: [Agent Data Skills Pack](https://tidybyte.gumroad.com/l/agent-data-skills?utm_source=github&utm_medium=readme&utm_campaign=tidy-byte-tools) ($1+, suggested $7) and the free [json-repair-skill](https://github.com/tidybytetools/json-repair-skill)
+- Instruction files for those agents: [AGENTS.md Starter Pack](https://tidybyte.gumroad.com/l/agents-md-starter-pack?utm_source=github&utm_medium=readme&utm_campaign=tidy-byte-tools) ($1+, suggested $5)
+- Ready-to-import n8n workflows for messy data: [n8n Data Cleanup Pack](https://tidybyte.gumroad.com/l/n8n-data-cleanup-pack?utm_source=github&utm_medium=readme&utm_campaign=tidy-byte-tools) ($1+, suggested $5)
+- n8n prompts plus workflows for alerts, retries, and duplicate webhooks: [n8n Prompt + Reliability Pack](https://tidybyte.gumroad.com/l/n8n-prompt-reliability-pack?utm_source=github&utm_medium=readme&utm_campaign=tidy-byte-tools) ($1+, suggested $5)
+- One-page command PDFs (git, jq, SQL, cron, Docker, and more): [Dev Cheat Sheets](https://tidybyte.gumroad.com/l/dev-cheat-sheets?utm_source=github&utm_medium=readme&utm_campaign=tidy-byte-tools) ($3)
 
-The site is [https://tidybytetools.com](https://tidybytetools.com).
+The site is [https://tidybytetools.com](https://tidybytetools.com?utm_source=github&utm_medium=readme&utm_campaign=tidy-byte-tools).
 
 ## Limits
 
