@@ -9,6 +9,11 @@
 
 # Tidy Byte Tools
 
+<!-- tbt-top-cta -->
+[![Run it hosted, no install](https://img.shields.io/badge/Run%20it%20hosted-no%20install-0b7285?style=for-the-badge)](https://apify.com/tidybytetools?ref=readme_top_button)
+
+**One-line install:** `pipx install tidy-byte-tools` (or `pip install tidy-byte-tools`). Hosted runs are pay per use on Apify. Apify's free plan includes monthly credit, enough to try it.
+
 **Install in Claude Code:** `claude mcp add tidy-byte-tools -- uvx --from tidy-byte-tools tidy-byte-tools-mcp`  
 **Use it when you ask:** "Fix this JSON, or pull the tables out of this PDF."
 
