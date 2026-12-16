@@ -8,7 +8,7 @@ on:
     inputs:
       skip:
         description: "Short names to leave alone, space separated"
-        default: "doc2md-lite pdf-table-pull-lite"
+        default: ""
       dry_run:
         description: "Only list what would change"
         type: boolean
