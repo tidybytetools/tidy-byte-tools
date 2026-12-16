@@ -165,7 +165,7 @@ The site is [https://tidybytetools.com](https://tidybytetools.com?utm_source=git
 - `link-check` needs a network. The other tools work offline.
 - The PDF tools read text PDFs. A scanned page with no text layer will not give useful tables or Markdown.
 - This wrapper does not change how each lite tool works. See that tool's README for its flags and limits.
-- In the Official MCP Registry as `io.github.tidybytetools/tidy-byte-tools`. You can also install the latest code from GitHub: `pip install git+https://github.com/tidybytetools/tidy-byte-tools`.
+- In the Official MCP Registry as `com.tidybytetools/tidy-byte-tools`. You can also install the latest code from GitHub: `pip install git+https://github.com/tidybytetools/tidy-byte-tools`.
 
 ## License
 
