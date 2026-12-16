@@ -1,0 +1,62 @@
+name: Retire old io.github registry names
+
+# Manual run. Marks every old io.github.tidybytetools/* entry in the official MCP Registry
+# as deprecated, with a note pointing to the com.tidybytetools/* name.
+# Logs in with GitHub OIDC (no browser, no stored token).
+on:
+  workflow_dispatch:
+    inputs:
+      skip:
+        description: "Short names to leave alone, space separated"
+        default: "doc2md-lite pdf-table-pull-lite"
+      dry_run:
+        description: "Only list what would change"
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+jobs:
+  deprecate:
+    runs-on: ubuntu-latest
+    permissions:
+      id-token: write
+      contents: read
+    env:
+      MCP_PUBLISHER_VERSION: v1.8.7
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Install cosign
+        uses: sigstore/cosign-installer@881c63bd87e38389154debd8331404ce7ca8a3ab # v4.1.4
+
+      - name: Download and verify mcp-publisher
+        run: |
+          set -euo pipefail
+          archive="mcp-publisher_linux_amd64.tar.gz"
+          base_url="https://github.com/modelcontextprotocol/registry/releases/download/${MCP_PUBLISHER_VERSION}"
+          curl --fail --location --silent --show-error --output "$archive" "$base_url/$archive"
+          curl --fail --location --silent --show-error --output "$archive.sigstore.json" "$base_url/$archive.sigstore.json"
+          cosign verify-blob \
+            --bundle "$archive.sigstore.json" \
+            --certificate-identity "https://github.com/modelcontextprotocol/registry/.github/workflows/release.yml@refs/tags/${MCP_PUBLISHER_VERSION}" \
+            --certificate-oidc-issuer "https://token.actions.githubusercontent.com" \
+            "$archive"
+          tar xzf "$archive" mcp-publisher
+          sudo mv mcp-publisher /usr/local/bin/
+          rm -f "$archive" "$archive.sigstore.json"
+
+      - name: Log in with GitHub OIDC
+        run: mcp-publisher login github-oidc
+
+      - name: Deprecate the old names
+        env:
+          DRY_RUN: ${{ inputs.dry_run }}
+          SKIP: ${{ inputs.skip }}
+        run: |
+          if [ "$DRY_RUN" = "true" ]; then
+            bash scripts/deprecate-io-github.sh --dry-run $SKIP
+          else
+            bash scripts/deprecate-io-github.sh $SKIP
+          fi
