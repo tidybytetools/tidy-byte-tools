@@ -19,5 +19,5 @@ for full in $names; do
   fi
   msg="Moved to com.tidybytetools/$short"
   if [ "$dry" = 1 ]; then echo "would deprecate all versions of $full: $msg"; continue; fi
-  mcp-publisher status --status deprecated --all-versions --message "$msg" "$full"
+  printf "y\n" | mcp-publisher status --status deprecated --all-versions --message "$msg" "$full"
 done
